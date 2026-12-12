@@ -11,7 +11,7 @@
 
 - 🔧 I build for the **Niri / Wayland** ecosystem in **C++** during leisure
 - 👻 Creator of **ghost-watch** - a SQLite-backed screen time tracker with an FTXUI dashboard, now on the AUR
-- 🐧 Daily driver: **NixOS** & (Previously **Fedora**, **Arch**)
+- 🐧 Daily driver: **aerynOS** & (Previously **Fedora**, **Arch** and **NixOS**)
 - 🏆 New to **Codeforces** and **AtCoder**, grinding competitive programming one problem at a time
 
 ---
@@ -58,10 +58,6 @@
   </a>
 </p>
 
----
-
-#### Note
-I somehow lost my old account [TheAK12](https://github.com/TheAK12/). So this is my new account. 🤧
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00D9FF&height=100&section=footer" width="100%"/>
 </p>
